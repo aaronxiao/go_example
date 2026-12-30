@@ -100,7 +100,7 @@ go test ./DesignModel/...
 go test ./dataStruct/...
 ```
 
-各示例相互独立，可按目录阅读对应源码。部分程序依赖本机已启动的 TCP 服务、代理或 etcd，运行前请先查看 `bin/config.ini` 与相关源码中的地址配置。
+按目录阅读源码即可。运行前请查看 `bin/config.ini`。
 
 ## 说明
 
